@@ -9,7 +9,7 @@ Online → Online account → **Delete account**, then confirm. The account is d
 
 ## On the web, without the game
 1. In the game, Online → Online account shows your **account code** and **account key**. Write them down.
-2. Open the deletion form: **<https://fleet-admiral-server-staging.maestrolabs-dev.workers.dev/account/delete>**
+2. Open the deletion form: **<https://fleet-admiral-server-production.maestrolabs-dev.workers.dev/account/delete>**
 3. Enter the account code and the key and confirm. The account is deleted at once.
 
 ## If you no longer have the game
