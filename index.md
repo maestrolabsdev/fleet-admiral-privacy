@@ -1,6 +1,6 @@
 # Fleet Admiral — Privacy Policy
 
-Last updated: December 3, 2026
+Last updated: December 27, 2026
 
 Fleet Admiral is a game by Maestro Dev Labs ("we"). This policy explains what data the game handles. It applies to
 Fleet Admiral as published on Google Play.
@@ -8,7 +8,10 @@ Fleet Admiral as published on Google Play.
 ## Summary
 - The game itself collects nothing, except when you use online play, described below: it then keeps an anonymous
   online account on our server (no name, email or other personal information). We never sell any data.
-- Your settings, your battle in progress and your career (rank, points, medals) are saved only on your device.
+- Your settings, your battle in progress, your career (rank, points, medals) and the fleets you put together yourself
+  are saved only on your device.
+- The Admiral, a computer opponent, learns your playing habits. They never leave your device, and you can delete them
+  in the game at any time.
 - Online play is optional; battles against the computer never use our server.
 - Signing in to Google Play Games is optional. If you sign in on your phone, Google receives your achievements and
   scores as described below.
@@ -19,6 +22,22 @@ Your settings (language, sound, game speed), your current battle and your career
 best battle) are saved only on your device, so you can continue where you left off. We cannot see this data. It is
 deleted when you uninstall the game or clear its data in Android settings. If Android backup is turned on for your
 device, Android may include this data in your own device backup to your Google account; we have no access to it.
+
+**Your own fleets.** For World War I battles you can put together your own fleets (ships and weapons). They, and your
+last choice of fleet and opponent, are saved in the same way as your settings: only on your device and never sent to us,
+but Android may include them in your own device backup if it is turned on.
+
+**The Admiral's memory of your habits.** After every battle against the computer the game notes where you tend to
+place your ships and where you tend to shoot first. The Admiral, a computer opponent, uses this to play against you.
+- It is a small set of numbers about your play in this game, and nothing else about you.
+- It is stored only on your device. It is never sent to us or anyone else, and it is excluded from Android backup and
+  from the transfer to a new device.
+- Online battles are never used for it.
+- You can switch it off in Settings → Admiral, and delete it there with "Forget my habits".
+
+**Replay of the last battle.** So that you can watch "How the Admiral hunted you", the game keeps a record of your last
+battle against the Admiral, and of the one in progress, on your device. Each finished battle against the Admiral
+replaces the one before. The record is excluded from Android backup too and is never sent anywhere.
 
 ## Google Play Games (optional)
 On your phone the game can connect to Google Play Games, a service of Google. You can play every part of the game
@@ -117,8 +136,10 @@ game on your phone while signed in. We do not access your location, vehicle data
 ## Deleting your data
 How to delete the data of Fleet Admiral:
 
-- **Saves on your device** (settings, the battle in progress, career, points and medals): uninstall Fleet Admiral,
-  or clear its data in Android Settings → Apps → Fleet Admiral → Storage → Clear storage. This deletes them for good.
+- **Saves on your device** (settings, the battle in progress, career, points and medals, your own fleets, the Admiral's
+  memory and the replay): uninstall Fleet Admiral, or clear its data in Android Settings → Apps → Fleet Admiral →
+  Storage → Clear storage. This deletes them for good.
+- **Only the Admiral's memory of your habits:** in the game, Settings → Admiral → "Forget my habits".
 - **Google Play Games data** (your Play Games profile, and the achievements and scores Fleet Admiral sent): delete it
   in your Play Games profile at https://play.google.com/games/profile or in your Google Account at
   https://myaccount.google.com. This data is held by Google; we cannot see or delete it for you.
